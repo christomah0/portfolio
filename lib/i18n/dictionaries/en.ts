@@ -247,7 +247,7 @@ export const en = {
     experienceDescription: "A timeline of my professional journey and the roles that have shaped my career.",
     present: "Present",
     aboutMeTitle: "About Me",
-    aboutMeDescription: "Hi, I'm Jean Christophe MAHALOMBA, a passionate and results-driven software developer with expertise in building scalable and robust applications. I thrive on solving complex problems and am dedicated to writing clean, efficient, and maintainable code. With a strong foundation in both front-end and back-end technologies, I enjoy bringing ideas to life from concept to deployment.",
+    aboutMeDescription: "Hi, I'm Jean Christophe MAHALOMBA, a passionate and results-driven software developer and IT support technician. I build scalable, robust applications with clean, efficient and maintainable code, drawing on a strong foundation in both front-end and back-end technologies. On the support side, I help users and teams solve their technical issues: diagnosing and troubleshooting problems, installing and configuring hardware and software, and keeping systems reliable day to day. Whether it's bringing an idea to life from concept to deployment or getting someone back to work quickly, I enjoy solving problems and making technology work for people.",
     techTitle: "Some Of Technologies I Use",
   },
 

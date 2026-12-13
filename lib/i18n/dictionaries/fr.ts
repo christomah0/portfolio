@@ -226,7 +226,7 @@ export const fr: Dictionary = {
     experienceDescription: "Une chronologie de mon parcours professionnel et des rôles qui ont façonné ma carrière.",
     present: "Présent",
     aboutMeTitle: "À propos de moi",
-    aboutMeDescription: "Bonjour, je suis Jean Christophe MAHALOMBA, un développeur logiciel passionné et axé sur les résultats, avec une expertise dans la création d'applications évolutives et robustes. J'aime résoudre des problèmes complexes et je m'engage à écrire un code propre, efficace et maintenable. Avec une solide base en technologies front-end et back-end, j'aime donner vie aux idées, du concept au déploiement.",
+    aboutMeDescription: "Bonjour, je suis Jean Christophe MAHALOMBA, développeur logiciel et technicien support informatique, passionné et axé sur les résultats. Je conçois des applications évolutives et robustes, avec un code propre, efficace et maintenable, en m'appuyant sur une solide base en technologies front-end et back-end. Côté support, j'accompagne les utilisateurs et les équipes dans la résolution de leurs problèmes techniques : diagnostic et dépannage, installation et configuration de matériel et de logiciels, et maintien de systèmes fiables au quotidien. Qu'il s'agisse de donner vie à une idée, du concept au déploiement, ou de remettre rapidement quelqu'un au travail, j'aime résoudre des problèmes et rendre la technologie utile aux gens.",
     techTitle: "Quelques technologies que j'utilise",
   },
 
