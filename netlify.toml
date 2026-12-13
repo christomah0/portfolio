@@ -1,0 +1,4 @@
+[build.environment]
+  # BETTER_AUTH_URL is the public site URL (it appears in robots.txt, sitemap and
+  # canonical links by design), so it must not be treated as a secret.
+  SECRETS_SCAN_OMIT_KEYS = "BETTER_AUTH_URL"
