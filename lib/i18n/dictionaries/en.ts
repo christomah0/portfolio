@@ -234,8 +234,8 @@ export const en = {
 
   // Hero section
   hero: {
-    title: "Software Developer",
-    description: "Ready to build something great? I'm a software developer with a knack for creating fast, responsive, and user-friendly applications. Let's connect and discuss how my skills can help you achieve your project goals.",
+    title: "Software Developer & IT Support Technician",
+    description: "Ready to build something great or need reliable IT support? I'm a software developer and IT support technician: I create fast, responsive, user-friendly applications, and I help users and teams keep their systems running smoothly through troubleshooting, setup and maintenance. Let's connect and discuss how I can help you reach your goals.",
   },
 
   // Public sections

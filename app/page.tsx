@@ -11,7 +11,7 @@ const personJsonLd = {
   name: siteConfig.name,
   givenName: "Jean Christophe",
   familyName: "Mahalomba",
-  jobTitle: siteConfig.jobTitle,
+  jobTitle: siteConfig.jobTitles,
   description: siteConfig.description,
   url: siteUrl,
   image: `${siteUrl}${siteConfig.image}`,

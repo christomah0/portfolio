@@ -214,8 +214,8 @@ export const fr: Dictionary = {
   },
 
   hero: {
-    title: "Développeur Logiciel",
-    description: "Prêt à construire quelque chose de génial ? Je suis un développeur logiciel passionné par la création d'applications rapides, réactives et conviviales. Discutons de la manière dont mes compétences peuvent vous aider à atteindre vos objectifs.",
+    title: "Développeur Logiciel & Technicien Support Informatique",
+    description: "Un projet à concrétiser ou besoin d'un support informatique fiable ? Je suis développeur logiciel et technicien support informatique : je crée des applications rapides, réactives et conviviales, et j'aide les utilisateurs et les équipes à garder leurs systèmes opérationnels grâce au dépannage, à l'installation et à la maintenance. Discutons de la manière dont je peux vous aider à atteindre vos objectifs.",
   },
 
   publicSections: {

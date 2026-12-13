@@ -8,9 +8,10 @@ export const siteUrl = (
 
 export const siteConfig = {
   name: "Jean Christophe Mahalomba",
-  jobTitle: "Full-Stack Software Developer",
+  jobTitle: "Software Developer & IT Support Technician",
+  jobTitles: ["Software Developer", "IT Support Technician"],
   description:
-    "Jean Christophe Mahalomba is a full-stack software developer building fast, responsive web applications with Next.js, React, TypeScript, Node.js and PostgreSQL. Explore projects, skills and experience.",
+    "Jean Christophe Mahalomba is a software developer and IT support technician, building fast, responsive web applications with Next.js, React, TypeScript, Node.js and PostgreSQL. Explore projects, skills and experience.",
   email: "christophemahalomba@gmail.com",
   image: "/my-photo.png",
   skills: [
@@ -23,6 +24,7 @@ export const siteConfig = {
     "Prisma",
     "Tailwind CSS",
     "Full-stack web development",
+    "IT support",
   ],
   sameAs: [
     "https://github.com/christomah0",
