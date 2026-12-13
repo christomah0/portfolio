@@ -40,7 +40,7 @@ const HeroSection = () => {
         {t.hero.description}
       </p>
       <SocialLink />
-      <Link href={"#about-me"} className="fixed bottom-6 sm:bottom-8 p-2 border border-black rounded-full hover:bg-black hover:text-white">
+      <Link href={"#about-me"} aria-label="Scroll down" className="fixed bottom-6 right-6 sm:bottom-8 sm:right-8 z-50 p-2 bg-white border border-black rounded-full hover:bg-black hover:text-white">
         <FaArrowDown size={14} className="text-black hover:text-white" />
       </Link>
     </section>
